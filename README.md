@@ -36,6 +36,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-activity-dark.svg?v=4"><source media="(prefers-color-scheme: light)" srcset="assets/sec-activity-light.svg?v=4"><img src="assets/sec-activity-dark.svg?v=4" alt="04 Activity" width="100%"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Kennurken&amp;card_width=1000&amp;card_height=200&amp;border_radius=20&amp;background=0E1217&amp;border=222A35&amp;stroke=222A35&amp;ring=00C9A7&amp;fire=FF7A1A&amp;currStreakLabel=00C9A7&amp;sideLabels=8E99A6&amp;currStreakNum=E8EDF2&amp;sideNums=E8EDF2&amp;dates=8E99A6"><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Kennurken&amp;card_width=1000&amp;card_height=200&amp;border_radius=20&amp;background=FFFFFF&amp;border=D9DFE6&amp;stroke=D9DFE6&amp;ring=00A88B&amp;fire=E8650F&amp;currStreakLabel=00A88B&amp;sideLabels=5A6573&amp;currStreakNum=141A21&amp;sideNums=141A21&amp;dates=5A6573"><img src="https://streak-stats.demolab.com/?user=Kennurken&amp;card_width=1000&amp;card_height=200&amp;border_radius=20&amp;background=0E1217&amp;border=222A35&amp;stroke=222A35&amp;ring=00C9A7&amp;fire=FF7A1A&amp;currStreakLabel=00C9A7&amp;sideLabels=8E99A6&amp;currStreakNum=E8EDF2&amp;sideNums=E8EDF2&amp;dates=8E99A6" alt="Contribution streak" width="100%"></picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kennurken/Kennurken/output/github-contribution-grid-snake-dark.svg"><img alt="contribution snake" src="https://raw.githubusercontent.com/Kennurken/Kennurken/output/github-contribution-grid-snake.svg" width="100%"></picture>
 
 <br><br>
