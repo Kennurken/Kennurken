@@ -110,7 +110,7 @@ def hero(t):
     b.append(text(tx + tw / 2, ty + 22, "~/ken — zsh", 12, t["muted"], "m", anchor="middle"))
     lines = [("$", "ken --stats"), ("", "1,399 tests across 3 flagship repos"), ("", "83k lines · Python, TypeScript"),
              ("$", "ken --now"), ("", "csa       live on AWS, 24/7"), ("", "nova      MVP · multi-tenant API"),
-             ("", "vq        live map veto, realtime")]
+             ("", "vq        1,000+ members, live bot")]
     y = ty + 64
     for i, (p, s) in enumerate(lines):
         d = f'style="animation-delay:{.3 + i*.38:.2f}s"'
@@ -271,11 +271,11 @@ PROJECTS = [
               "One API, each university isolated as a tenant."],
          metrics=[("107", "tests"), ("4", "shared packages"), ("3", "languages")],
          stack=["TypeScript", "Next.js", "FastAPI", "pnpm", "Turbo", "Docker", "CI"], diagram=diag_nova),
-    dict(key="vq", idx="03", title="Val Qauym", pills=["PRIVATE", "REALTIME"],
-         tag=["Tournament tooling for a Kazakh VALORANT community:", "solo sign-ups, rank-balanced team builder and a",
-              "live Faceit-style map veto for captains and stream."],
-         metrics=[("2", "apps"), ("59", "tests"), ("24k", "lines of ts")],
-         stack=["Next.js", "TypeScript", "Supabase", "Realtime", "Tailwind", "Vercel"], diagram=diag_vq),
+    dict(key="vq", idx="03", title="Val Qauym", pills=["LIVE", "CORE DEV"],
+         tag=["Bot and website behind Kazakhstan's largest", "VALORANT community: automated customs, Elo,",
+              "tournaments with a live map veto and admin panel."],
+         metrics=[("1,000+", "discord members"), ("700+", "auto customs"), ("163", "merged PRs")],
+         stack=["Python", "aiohttp", "React", "TypeScript", "PostgreSQL", "Supabase"], diagram=diag_vq),
 ]
 
 
