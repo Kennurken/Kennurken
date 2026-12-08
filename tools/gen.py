@@ -19,7 +19,7 @@ THEMES = {
                   text="#141A21", muted="#5A6573", dim="#B4BDC8", glow=0.16),
 }
 BRAND = "#00C9A7"
-ACC = {"phoecord": "#FF7A1A", "csa": "#22D39A", "zofu": "#5B8CFF", "vq": "#FF4655"}
+ACC = {"phoecord": "#FF7A1A", "csa": "#22D39A", "nova": "#5B8CFF", "vq": "#FF4655"}
 
 CSS = """
 .s{font-family:%(sans)s}.m{font-family:%(mono)s}
@@ -91,7 +91,7 @@ def pill(x, y, s, color, size=11):
 # ---------------------------------------------------------------- hero
 def hero(t):
     W, H = 1000, 440
-    defs = dots("hd", t) + glow("hg", BRAND, "88%", "0%", t["glow"]) + glow("hg2", ACC["zofu"], "0%", "100%", t["glow"] * .5)
+    defs = dots("hd", t) + glow("hg", BRAND, "88%", "0%", t["glow"]) + glow("hg2", ACC["nova"], "0%", "100%", t["glow"] * .5)
     clip, base = panel(W, H, t, "hd", "hg")
     b = [clip.replace("<clipPath", "<clipPath") if False else "", base,
          f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="20" fill="url(#hg2)"/>']
@@ -109,7 +109,7 @@ def hero(t):
         b.append(f'<circle cx="{tx+22+i*18}" cy="{ty+17}" r="5.5" fill="{c}"/>')
     b.append(text(tx + tw / 2, ty + 22, "~/ken — zsh", 12, t["muted"], "m", anchor="middle"))
     lines = [("$", "ken --stats"), ("", "1,399 tests across 3 flagship repos"), ("", "83k lines · Python, TypeScript"),
-             ("$", "ken --now"), ("", "csa       live on AWS, 24/7"), ("", "zofu      MVP · multi-tenant API"),
+             ("$", "ken --now"), ("", "csa       live on AWS, 24/7"), ("", "nova      MVP · multi-tenant API"),
              ("", "vq        live map veto, realtime")]
     y = ty + 64
     for i, (p, s) in enumerate(lines):
@@ -205,7 +205,7 @@ def diag_csa(t, c):
     return "".join(g)
 
 
-def diag_zofu(t, c):
+def diag_nova(t, c):
     g = [f'<rect x="34" y="34" width="62" height="108" rx="12" fill="{t["panel"]}" stroke="{t["line"]}"/>',
          f'<rect x="54" y="40" width="22" height="5" rx="2.5" fill="{t["line"]}"/>',
          f'<rect x="42" y="56" width="46" height="8" rx="3" fill="{c}" fill-opacity=".5"/>',
@@ -266,11 +266,11 @@ PROJECTS = [
               "statistical backtest gates. It never places orders."],
          metrics=[("1,233", "tests"), ("52k", "lines of python"), ("13", "data-quality checks")],
          stack=["Python", "SQLite", "Parquet", "aiogram 3", "Docker", "AWS EC2", "S3"], diagram=diag_csa),
-    dict(key="zofu", idx="02", title="Zofu", pills=["PRIVATE", "MVP"],
+    dict(key="nova", idx="02", title="Nova", pills=["PRIVATE", "MVP"],
          tag=["University platform: a mobile app for students and", "a web cabinet for curators and the dean's office.",
               "One API, each university isolated as a tenant."],
          metrics=[("107", "tests"), ("4", "shared packages"), ("3", "languages")],
-         stack=["TypeScript", "Next.js", "FastAPI", "pnpm", "Turbo", "Docker", "CI"], diagram=diag_zofu),
+         stack=["TypeScript", "Next.js", "FastAPI", "pnpm", "Turbo", "Docker", "CI"], diagram=diag_nova),
     dict(key="vq", idx="03", title="Val Qauym", pills=["PRIVATE", "REALTIME"],
          tag=["Tournament tooling for a Kazakh VALORANT community:", "solo sign-ups, rank-balanced team builder and a",
               "live Faceit-style map veto for captains and stream."],
@@ -312,7 +312,7 @@ def card(p, t):
 TILES = [
     ("wallet", "Java", "Double-entry ledger, row-locked idempotent", "transfers, rotating JWT refresh.", "1000 parallel transfers, books balance", BRAND),
     ("qalqan-ai", "Python", "Anti-fraud API: Redis cache → threat DBs →", "fine-tuned XLM-R → LLM. Ext + PWA + bot.", "7-tier detection pipeline", ACC["csa"]),
-    ("kazgpt", "Python · Java", "Offline Kazakh assistant. Qwen2.5-7B QLoRA", "on KazQAD behind Spring WebFlux streaming.", "runs fully local via Ollama", ACC["zofu"]),
+    ("kazgpt", "Python · Java", "Offline Kazakh assistant. Qwen2.5-7B QLoRA", "on KazQAD behind Spring WebFlux streaming.", "runs fully local via Ollama", ACC["nova"]),
     ("tender-tracker", "TypeScript", "goszakup.gov.kz lots closing within 2 hours", "with 0–1 bidders. Live dashboard.", "Next.js + Supabase", ACC["phoecord"]),
     ("LiveWall", "Swift", "Live wallpapers for macOS: video, web pages,", "GLSL shaders and interactive scenes.", "native macOS app in Swift", ACC["vq"]),
     ("+ more", "16 public repos", "Flutter apps, FastAPI services, CLI tools,", "university labs and experiments.", "see all repositories →", BRAND),
