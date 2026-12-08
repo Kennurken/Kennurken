@@ -124,7 +124,7 @@ def hero(t):
              f'<rect x="{tx+36}" y="{y-13}" width="9" height="16" fill="{BRAND}" class="cur"/></g>')
     # stats strip
     b.append(f'<line x1="48" y1="342" x2="952" y2="342" stroke="{t["line"]}"/>')
-    stats = [("83k+", "lines in featured repos"), ("1,399", "automated tests"), ("3", "flagship products"), ("24/7", "CSA live on AWS EC2")]
+    stats = [("83k+", "lines in featured repos"), ("1,399", "automated tests"), ("4", "flagship products"), ("24/7", "CSA live on AWS EC2")]
     for i, (n, l) in enumerate(stats):
         x = 48 + i * 232
         b.append(text(x, 392, n, 36, t["text"], weight=800, extra='letter-spacing="-1"'))
@@ -276,6 +276,11 @@ PROJECTS = [
               "tournaments with a live map veto and admin panel."],
          metrics=[("1,000+", "discord members"), ("700+", "auto customs"), ("163", "merged PRs")],
          stack=["Python", "aiohttp", "React", "TypeScript", "PostgreSQL", "Supabase"], diagram=diag_vq),
+    dict(key="phoecord", idx="04", title="PhoeCord", pills=["OPEN SOURCE", "CORE DEV"],
+         tag=["Plugins and themes for Discord's native Rust", "client. A local proxy rewrites REST/Gateway",
+              "traffic, plugins run sandboxed as WASM."],
+         metrics=[("55", "merged PRs"), ("14", "rust crates"), ("1,800+", "tests")],
+         stack=["Rust", "GPUI", "WASM", "WIT", "Tokio", "TLS/MITM"], diagram=diag_phoecord),
 ]
 
 
@@ -369,7 +374,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     for name, t in THEMES.items():
         files = {"hero": hero(t), "stack": stack(t), "footer": footer(t),
-                 "sec-work": section("01", "Selected work", "3 flagship projects", t),
+                 "sec-work": section("01", "Selected work", "4 flagship projects", t),
                  "sec-more": section("02", "Also built", "16 public repos", t),
                  "sec-stack": section("03", "Stack", "what I reach for", t),
                  "sec-activity": section("04", "Activity", "updated daily", t)}
